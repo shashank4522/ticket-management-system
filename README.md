@@ -1,5 +1,10 @@
 # Ticket Management System (TicketDesk)
 
+[![CI](https://github.com/shashank4522/ticket-management-system/actions/workflows/ci.yml/badge.svg)](https://github.com/shashank4522/ticket-management-system/actions/workflows/ci.yml)
+![.NET 8](https://img.shields.io/badge/.NET-8.0-512BD4?logo=dotnet&logoColor=white)
+![Angular 18](https://img.shields.io/badge/Angular-18-DD0031?logo=angular&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-2022-CC2927?logo=microsoftsqlserver&logoColor=white)
+
 A full-stack support ticket management platform built with **ASP.NET Core Web API (.NET 8)**, **Entity Framework Core**, **SQL Server**, and **Angular 18**.
 
 ## Key Features
