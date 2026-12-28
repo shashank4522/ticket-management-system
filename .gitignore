@@ -1,0 +1,18 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+appsettings.Local.json
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+*.log
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/
